@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="COGNI — рекламные ролики, анимация и визуалы. Избранные фильмы и фотосерии.">
+  <title>COGNI — Films &amp; Images</title>
+  <link rel="canonical" href="https://cogni-ai-studio.github.io/portfolio/">
+  <link rel="icon" type="image/png" href="assets/cogni-social.png">
+  <link rel="apple-touch-icon" href="assets/cogni-social.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="COGNI">
+  <meta property="og:title" content="COGNI — Films &amp; Images">
+  <meta property="og:description" content="Создаём рекламные ролики, анимацию и визуалы по референсу, наброску идеи или с нуля.">
+  <meta property="og:url" content="https://cogni-ai-studio.github.io/portfolio/">
+  <meta property="og:image" content="https://cogni-ai-studio.github.io/portfolio/assets/cogni-social.png">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Логотип COGNI">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="site.css?v=amber-way">
+  <link rel="stylesheet" href="cinema.css?v=amber-way">
+  <script src="scroll.js?v=amber-way" defer></script>
+  <script src="work.js?v=clean" defer></script>
+  <script src="stills.js?v=motion" defer></script>
+  <script src="motion.js?v=amber-way" defer></script>
+  <script src="cinema.js?v=clean" defer></script>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <header class="header" id="top">
+    <a class="wordmark" href="#top" aria-label="COGNI home">COGNI<span>.</span></a>
+    <a class="nav-contact" href="https://t.me/aicogni1" lang="ru" target="_blank" rel="noopener" aria-label="Связаться в Telegram" data-magnetic>Связаться</a>
+  </header>
+
+  <main>
+    <div class="galaxy-backdrop" aria-hidden="true"></div>
+    <div class="mark-track" aria-hidden="true">
+      <div class="mark-stage">
+        <img class="mark" src="assets/cogni-mark.png" alt="" width="2480" height="1216" fetchpriority="high">
+        <canvas class="mark-dust"></canvas>
+      </div>
+    </div>
+
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <h1 class="display" id="intro-title"><span class="hero-line"><span class="hero-ink">COGNI MAKES</span></span> <span class="hero-line"><span class="hero-ink">IT REAL<span class="hero-period">.</span></span></span></h1>
+        <p class="intro-description" lang="ru">Создаём рекламные ролики, анимацию и визуалы по референсу, наброску идеи или с нуля.</p>
+      </div>
+      <button type="button" class="hero-pulse" aria-label="Рассыпать и собрать логотип COGNI" lang="ru" disabled></button>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work-heading">
+        <h2 class="display" id="work-title"><span>SELECTED WORK</span></h2>
+        <div class="cinema-tools" lang="ru" hidden>
+          <button type="button" class="work-screening" aria-haspopup="dialog">
+            <span class="screening-icon" aria-hidden="true"></span>Смотреть подряд
+          </button>
+          <div class="view-switch" role="group" aria-label="Вид портфолио">
+            <button type="button" data-layout="film" aria-label="Кинолента" title="Кинолента" aria-pressed="false">
+              <svg width="24" height="22" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 6v10M5 4v14M19 4v14M23 6v10"/><rect x="8.5" y="3" width="7" height="16" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button type="button" data-layout="grid" aria-label="Сетка" title="Сетка" aria-pressed="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 1h7.5v7.5H1zM11.5 1H19v7.5h-7.5zM1 11.5h7.5V19H1zM11.5 11.5H19V19h-7.5z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="work-grid portfolio-grid">
+        <a class="work-card" href="assets/work/film-01.mp4" data-teaser="assets/work/film-01-preview.mp4">
+          <span class="work-frame">
+            <img src="assets/work/film-01.webp" alt="" loading="lazy" decoding="async">
+            <video class="work-teaser" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <span class="work-play" aria-hidden="true"></span>
+          </span>
+          <span class="work-caption"><strong class="work-name">Black in Motion</strong><span class="work-type">Fashion film</span></span>
+        </a>
+        <a class="work-card is-portrait" href="assets/work/film-02.mp4" data-teaser="assets/work/film-02-preview.mp4">
+          <span class="work-frame">
+            <img src="assets/work/film-02.webp" alt="" loading="lazy" decoding="async">
+            <video class="work-teaser" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <span class="work-play" aria-hidden="true"></span>
+          </span>
+          <span class="work-caption"><strong class="work-name">Alpine Color</strong><span class="work-type">Outerwear film</span></span>
+        </a>
+        <a class="work-card is-portrait" href="assets/work/film-03.mp4" data-teaser="assets/work/film-03-preview.mp4">
+          <span class="work-frame">
+            <img src="assets/work/film-03.webp" alt="" loading="lazy" decoding="async">
+            <video class="work-teaser" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <span class="work-play" aria-hidden="true"></span>
+          </span>
+          <span class="work-caption"><strong class="work-name">Night Run</strong><span class="work-type">Ski film</span></span>
+        </a>
+        <a class="work-card" href="assets/work/film-04.mp4" data-teaser="assets/work/film-04-preview.mp4">
+          <span class="work-frame">
+            <img src="assets/work/film-04.webp" alt="" loading="lazy" decoding="async">
+            <video class="work-teaser" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <span class="work-play" aria-hidden="true"></span>
+          </span>
+          <span class="work-caption"><strong class="work-name">Holiday in Red</strong><span class="work-type">Holiday film</span></span>
+        </a>
+        <a class="work-card" href="assets/work/film-05.mp4" data-teaser="assets/work/film-05-preview.mp4">
+          <span class="work-frame">
+            <img src="assets/work/film-05.webp" alt="" loading="lazy" decoding="async">
+            <video class="work-teaser" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <span class="work-play" aria-hidden="true"></span>
+          </span>
+          <span class="work-caption"><strong class="work-name">Ultraviolet</strong><span class="work-type">Fashion film</span></span>
+        </a>
+        <a class="work-card" href="assets/work/film-06.mp4" data-teaser="assets/work/film-06-preview.mp4">
+          <span class="work-frame">
+            <img src="assets/work/film-06.webp" alt="" loading="lazy" decoding="async">
+            <video class="work-teaser" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <span class="work-play" aria-hidden="true"></span>
+          </span>
+          <span class="work-caption"><strong class="work-name">Above the Clouds</strong><span class="work-type">Fashion film</span></span>
+        </a>
+      </div>
+      <div class="film-controls" lang="ru" hidden>
+        <button type="button" class="film-step" data-film-step="-1" aria-label="Предыдущий ролик"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 1 1 9l8 8"/></svg></button>
+        <div class="film-chapters" role="group" aria-label="Выбрать ролик"></div>
+        <button type="button" class="film-step" data-film-step="1" aria-label="Следующий ролик"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m1 1 8 8-8 8"/></svg></button>
+      </div>
+    </section>
+
+    <section class="stills" id="stills" aria-labelledby="stills-title">
+      <div class="stills-heading">
+        <h2 class="display" id="stills-title"><span>IMAGES</span></h2>
+      </div>
+      <details class="photo-series">
+        <summary class="photo-series-summary">
+          <span class="photo-series-cover" aria-hidden="true">
+            <img src="assets/stills/7508-thumb.webp" alt="" data-position="front" loading="lazy" decoding="async">
+            <img src="assets/stills/7506-thumb.webp" alt="" data-position="right" loading="lazy" decoding="async">
+            <img src="assets/stills/7498-thumb.webp" alt="" data-position="back" loading="lazy" decoding="async">
+            <img src="assets/stills/7495-thumb.webp" alt="" data-position="left" loading="lazy" decoding="async">
+          </span>
+          <span class="photo-series-copy">
+            <span class="photo-series-count" lang="ru">17 фотографий</span>
+            <strong class="photo-series-title">Coast in Color</strong>
+            <span class="photo-series-action" lang="ru">
+              <span class="photo-series-open">Смотреть серию</span>
+              <span class="photo-series-close">Свернуть серию</span>
+              <span class="photo-series-chevron" aria-hidden="true"></span>
+            </span>
+          </span>
+        </summary>
+        <div class="stills-grid portfolio-grid">
+          <a class="photo-tile" href="assets/stills/7508.webp" style="--photo-focus: 10%"><img src="assets/stills/7508-thumb.webp" srcset="assets/stills/7508-thumb.webp 360w, assets/stills/7508.webp 956w" sizes="(max-width: 860px) 44vw, (max-width: 1600px) 22vw, 342px" alt="Blue dress beside clear turquoise water" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7510.webp"><img src="assets/stills/7510-thumb.webp" alt="Blue dress in sunlight against a stone wall" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7507.webp" style="--photo-focus: 58%"><img src="assets/stills/7507-thumb.webp" alt="Blue dress on seaside steps against a white wall" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7506.webp" style="--photo-focus: 17%"><img src="assets/stills/7506-thumb.webp" srcset="assets/stills/7506-thumb.webp 360w, assets/stills/7506.webp 956w" sizes="(max-width: 860px) 44vw, (max-width: 1600px) 22vw, 342px" alt="Yellow dress overlooking a blue inlet" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7498.webp" style="--photo-focus: 11%"><img src="assets/stills/7498-thumb.webp" alt="White top and orange skirt on a boat" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7495.webp" style="--photo-focus: 22%"><img src="assets/stills/7495-thumb.webp" alt="Lime and white outfit in front of a blue door" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7509.webp" style="--photo-focus: 28%"><img src="assets/stills/7509-thumb.webp" alt="Blue dress in a sunlit stone passage" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7503.webp" style="--photo-focus: 9%"><img src="assets/stills/7503-thumb.webp" alt="Ivory top beside a wooden shutter" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7505.webp" style="--photo-focus: 47%"><img src="assets/stills/7505-thumb.webp" alt="Yellow dress on a white beach chair" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7504.webp" style="--photo-focus: 11%"><img src="assets/stills/7504-thumb.webp" alt="Yellow dress by a railing overlooking the sea" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7494.webp"><img src="assets/stills/7494-thumb.webp" alt="Lime outfit and white shirt on the beach" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7496.webp" style="--photo-focus: 0%"><img src="assets/stills/7496-thumb.webp" alt="Smiling portrait in lime and white by the sea" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7502.webp" style="--photo-focus: 4%"><img src="assets/stills/7502-thumb.webp" alt="Teal skirt and white top in the surf" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7501.webp" style="--photo-focus: 55%"><img src="assets/stills/7501-thumb.webp" alt="Teal skirt and white top on the bow of a boat" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7500.webp"><img src="assets/stills/7500-thumb.webp" alt="Orange skirt and white shirt framed by a blue doorway" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7499.webp" style="--photo-focus: 2%"><img src="assets/stills/7499-thumb.webp" alt="Orange skirt and white shirt on sunlit rocks" loading="lazy" decoding="async"></a>
+          <a class="photo-tile" href="assets/stills/7497.webp"><img src="assets/stills/7497-thumb.webp" alt="Orange skirt and white shirt on a wooden boat deck" loading="lazy" decoding="async"></a>
+        </div>
+      </details>
+    </section>
+
+    <section class="overview" id="what-we-make" aria-labelledby="overview-title" lang="ru">
+      <div class="overview-copy">
+        <h2 class="display" id="overview-title"><span>О СТУДИИ</span></h2>
+        <div class="about-content">
+          <div>
+            <p class="about-lead">COGNI — молодой креативный продакшен.</p>
+            <p>Создаём рекламные ролики, анимацию и визуалы. Начинаем с референса, короткого брифа или чистого листа.</p>
+          </div>
+          <div>
+            <p>Сейчас работаем с <strong>Movie Park</strong> и <strong>Skillerz</strong>, а также с известными русскоязычными брендами и блогерами.</p>
+            <p>Используем <strong>Claude, Codex, Higgsfield, Blender, Adobe Photoshop</strong> и другие современные инструменты. Подбираем их под задачу — от идеи и сценария до 3D, монтажа и ретуши.</p>
+          </div>
+        </div>
+        <dl class="services">
+          <div>
+            <dt>Реклама</dt>
+            <dd>Продуктовые ролики, реклама для соцсетей и видео для запусков.</dd>
+          </div>
+          <div>
+            <dt>Анимация</dt>
+            <dd>Мультфильмы, истории с персонажами и моушн-графика.</dd>
+          </div>
+          <div>
+            <dt>Визуалы</dt>
+            <dd>Изображения для кампаний, концепт-арт и сцены с нуля.</dd>
+          </div>
+        </dl>
+        <div class="overview-actions">
+          <a class="nav-contact" href="https://t.me/aicogni1" target="_blank" rel="noopener" data-magnetic>Обсудить проект</a>
+          <nav class="social-links" aria-label="Социальные сети COGNI">
+            <a href="https://www.instagram.com/ai_cogni/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://t.me/cogni1" target="_blank" rel="noopener">Telegram-канал</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="logo-finale" id="logo-finale" aria-label="COGNI logo">
+      <img class="finale-mark" src="assets/cogni-mark.png" alt="" width="2480" height="1216">
+    </section>
+  </main>
+
+  <dialog class="work-player" aria-labelledby="work-player-title">
+    <div class="player-header">
+      <h2 id="work-player-title" aria-live="polite">Selected work</h2>
+      <span class="screening-position" hidden></span>
+      <form method="dialog"><button class="player-close" type="submit" lang="ru" autofocus>Закрыть</button></form>
+    </div>
+    <video class="player-video" controls playsinline preload="metadata"></video>
+    <p class="player-notice" lang="ru" hidden>Не удалось запустить видео. <a>Открыть файл</a></p>
+    <nav class="screening-strip" aria-label="Перейти к ролику" lang="ru" hidden></nav>
+  </dialog>
+
+  <dialog class="work-player photo-player" aria-labelledby="photo-player-title">
+    <div class="player-header">
+      <h2 id="photo-player-title">Coast in Color</h2>
+      <form method="dialog"><button class="player-close" type="submit" autofocus>Close</button></form>
+    </div>
+    <img class="player-photo" alt="">
+    <div class="photo-controls">
+      <button class="player-close" type="button" data-step="-1" aria-label="Previous photo">Previous</button>
+      <output class="photo-position" aria-live="polite"></output>
+      <button class="player-close" type="button" data-step="1" aria-label="Next photo">Next</button>
+    </div>
+  </dialog>
+</body>
+</html>
